@@ -83,3 +83,8 @@ pg_dump -cC --inserts -U freecodecamp universe > universe.sql
 git remote add origin https://github.com/Sakib-Hossain-shishir/fcc-postgree-universedb.git
 git commit -m"init commit"
 git add .
+git commit -m"init commit"
+git push
+git push
+git remote add origin https://github.com/Sakib-Hossain-shishir/fcc-postgree-universedb.git
+git add .
